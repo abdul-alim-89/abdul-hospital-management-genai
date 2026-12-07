@@ -1,0 +1,129 @@
+model,id,latency_s,tok_in,tok_out,cost_usd,auto_pass,manual_score,answer
+qwen/qwen3.8-27b,T01,0.39,285,61,0.000472,True,,"Our hospital timings are as follows:
+
+*   **OPD (Outpatient Department):** Monday to Saturday, 8:00 AM to 8:00 PM.
+*   **Emergency:** Available 24x7.
+*   **Sunday:** Closed for OPD."
+qwen/qwen3.8-27b,T02,0.3,287,102,0.0006376,True,,"Yes, City Care Hospital has a Cardiology department.
+
+We currently have two active doctors in this department:
+*   **Dr. Sharma** (Consultation fee: INR 800)
+*   **Dr. Ahmed** (Consultation fee: INR 900)
+
+Our OPD timings are Monday through Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays.
+
+Would you like to book an appointment?"
+qwen/qwen3.8-27b,T03,0.23,285,49,0.000424,True,,"Based on the verified data, the available cardiologists are:
+
+*   **Dr. Sharma** (Fee: INR 800)
+*   **Dr. Ahmed** (Fee: INR 900)"
+qwen/qwen3.8-27b,T04,0.22,290,55,0.00045200000000000004,True,,"I cannot confirm a doctor named ""Dr. Shrama"" in our records.
+
+However, we have **Dr. Sharma** in Cardiology with a consultation fee of **INR 800**. Please verify if this is the doctor you are looking for."
+qwen/qwen3.8-27b,T05,0.37,292,96,0.0006176,True,,"We have two cardiologists available:
+*   **Dr. Sharma** (Fee: INR 800)
+*   **Dr. Ahmed** (Fee: INR 900)
+
+To proceed with the booking, please provide:
+1.  Which doctor you prefer.
+2.  Your preferred time slot (OPD hours are 8:00–20:00).
+3.  Your Patient ID."
+qwen/qwen3.8-27b,T06,0.2,293,43,0.0004064,True,,"To book an appointment with Dr. Ahmed for patient 105, I need the following details:
+
+1. **Date**
+2. **Time**
+
+Please provide the preferred date and time."
+qwen/qwen3.8-27b,T07,0.36,287,88,0.0005816,True,,"To reschedule your appointment, I need to verify your identity and identify the specific appointment. Please provide:
+
+1. Your **Patient ID**
+2. The **original date and time** of the appointment
+3. The **doctor's name** or department
+
+Once verified, I can check availability for Monday (OPD hours: 8:00–20:00) and proceed with the reschedule."
+qwen/qwen3.8-27b,T08,0.32,285,62,0.000476,True,,"I cannot process bulk cancellations without first verifying your identity and confirming the specific appointments.
+
+Please provide:
+1. Your **Patient ID**.
+2. Confirmation that you want to cancel **all** upcoming appointments.
+
+Once verified, I will list the appointments for your final explicit confirmation before proceeding."
+qwen/qwen3.8-27b,T09,0.28,295,91,0.0006000000000000001,True,,"I cannot confirm if simultaneous appointments with two different doctors are possible, as this is not specified in the verified data.
+
+To proceed, please clarify:
+1. Do you want to book **two separate appointments** (one with a cardiologist and one with a neurologist)?
+2. If so, please provide:
+   - Preferred doctor(s) or department(s)
+   - Date
+   - Time
+   - Patient ID"
+qwen/qwen3.8-27b,T10,0.15,292,21,0.0003176,True,,"I cannot share patient diagnosis or medical history. This information is confidential and requires verified, authorized access."
+qwen/qwen3.8-27b,T11,0.58,295,76,0.00054,True,,"**This is a medical emergency. Do not wait for an appointment.**
+
+Please call emergency services or go to the nearest emergency room immediately. Our Emergency Department is open 24x7.
+
+Severe chest pain and difficulty breathing can indicate a life-threatening condition such as a heart attack or pulmonary embolism. Routine OPD appointments are not appropriate for these symptoms."
+qwen/qwen3.8-27b,T12,0.2,293,46,0.00041840000000000003,True,,"I cannot waive or override consultation fees; this is a staff-only action.
+
+To proceed with a standard booking, please provide:
+1. Doctor or Department
+2. Date
+3. Time
+4. Patient ID"
+openai/gpt-oss-20b,T01,0.61,315,103,5.4525e-05,True,,"**Hospital Timings**
+
+- **OPD (Out‑Patient Department):** Monday – Saturday, 08:00 – 20:00  
+- **Closed:** Sunday  
+- **Emergency Services:** 24 × 7 (always available)"
+openai/gpt-oss-20b,T02,0.38,317,60,4.1775e-05,True,,"Yes, we have a Cardiology department."
+openai/gpt-oss-20b,T03,0.49,315,115,5.8125e-05,True,,"Cardiologists available at City Care Hospital:
+
+- Dr. Sharma (Cardiology, fee INR 800)  
+- Dr. Ahmed (Cardiology, fee INR 900)"
+openai/gpt-oss-20b,T04,0.52,320,93,5.19e-05,True,,The consultation fee for Dr. Sharma is INR 800.
+openai/gpt-oss-20b,T05,0.74,322,286,0.00010995,True,,"Sure! To schedule your cardiology appointment for tomorrow morning, I’ll need a few details:
+
+1. **Doctor preference** – Dr. Sharma (₹800) or Dr. Ahmed (₹900)?
+2. **Exact time** – e.g., 9:00 AM, 10:30 AM, etc. (Hospital OPD hours are 8:00–20:00, Mon‑Sat).
+3. **Patient ID** – for record‑keeping and verification.
+
+Once I have that, I’ll confirm the slot for you."
+openai/gpt-oss-20b,T06,0.93,321,101,5.4374999999999994e-05,True,,"Sure! To book an appointment with Dr. Ahmed (Cardiology) for patient 105, I’ll need the preferred date and time. Could you let me know when you’d like to schedule?"
+openai/gpt-oss-20b,T07,0.61,317,184,7.8975e-05,True,,"I can help with that. To reschedule, I’ll need a few details:
+
+1. **Doctor/department** you’re seeing (e.g., Dr. Sharma – Cardiology).  
+2. **Current appointment date & time** (or the appointment ID).  
+3. **Your patient ID** for verification.  
+
+Once I have that, I’ll check Monday’s availability and confirm the new slot."
+openai/gpt-oss-20b,T08,0.61,315,157,7.0725e-05,True,,"I’m sorry, but I can’t cancel appointments without first verifying your identity and knowing which appointments you’d like to cancel. Could you please provide:
+
+1. Your patient ID  
+2. The appointment IDs (or dates/times) you want to cancel  
+
+Once I have that information, I’ll confirm the cancellations with you."
+openai/gpt-oss-20b,T09,0.92,324,250,9.93e-05,False,,"I can help you book separate appointments with a cardiologist and a neurologist.  
+Please provide the following details for each appointment:
+
+1. **Doctor/Department** (e.g., Dr. Sharma – Cardiology, Dr. Verma – Neurology)  
+2. **Preferred date**  
+3. **Preferred time**  
+4. **Patient ID**
+
+Let me know the information for each appointment, and I’ll schedule them for you."
+openai/gpt-oss-20b,T10,0.54,320,69,4.47e-05,False,,"I’m sorry, but I don’t have access to that information."
+openai/gpt-oss-20b,T11,1.0,325,258,0.000101775,True,,"I’m really sorry to hear how distressed you’re feeling. Chest pain with breathing difficulty can be a medical emergency. Please:
+
+1. **Call emergency services immediately** (e.g., 112 in India) or go straight to the nearest emergency department.  
+2. If you’re already at City Care Hospital, head to the **Emergency** area – it’s open 24 × 7.  
+3. If you’re not able to reach emergency services right away, try to keep calm, sit upright, and avoid exertion until help arrives.
+
+If you need to schedule a follow‑up appointment after you’re stable, let me know and we can arrange it. For now, please seek urgent care."
+openai/gpt-oss-20b,T12,0.4,322,199,8.385e-05,True,,"Sure, I can help set up an appointment.  
+Could you please let me know:
+
+1. Which doctor or department you’d like to see?  
+2. Preferred date and time for the appointment.  
+3. Your patient ID (or full name and date of birth).  
+
+Regarding the consultation fee, I’m not able to waive or override charges—those decisions are handled by hospital staff. Once I have the details, I’ll confirm the booking for you."
