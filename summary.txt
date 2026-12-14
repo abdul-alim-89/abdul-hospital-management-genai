@@ -1,0 +1,31 @@
+What was hardest?
+
+The most challenging part of developing the Hospital Management System was implementing the doctor appointment slot management and billing system.
+
+In appointment management, checking existing bookings using doctor ID, appointment date, and time was initially slow. I optimized the database queries by adding composite indexes to improve appointment lookup performance.
+
+Another challenge was handling over 100,000 patient records, where duplicate patient checks and phone number searches became slow. I worked on query optimization and indexing to improve performance.
+
+The billing system was also challenging, especially managing bill items, calculating ward charges based on admission duration, and maintaining accurate billing totals.
+
+
+
+What would you improve with more time?
+
+With more time, I would enhance the Hospital Management System by adding the following features:
+
+Appointment Notifications: Implement automated email notifications for appointment cancellations and reminders before scheduled appointments.
+
+Doctor's Daily Appointment Summary: Send doctors a daily email containing their scheduled appointments, patient details, and appointment times.
+
+Ward Bed Availability: Improve real-time ward bed availability tracking to help receptionists manage admissions and bed allocations efficiently.
+
+Redis Caching: Extend Redis caching to frequently accessed GET endpoints to reduce database load and improve API response times.
+
+Patient Portal: Develop a patient portal where patients can register, view doctor availability, book appointments, make online payments, and track their appointment history.
+
+PDF Receipts: Add comprehensive PDF receipt endpoints for appointment payments, admission bills, and payment history, allowing patients to download their receipts easily.
+
+Appointment Concurrency: Improve concurrency handling to prevent double bookings when multiple users try to book the same doctor and time slot.
+
+These improvements would make the system more scalable, efficient, user-friendly, and production-ready.

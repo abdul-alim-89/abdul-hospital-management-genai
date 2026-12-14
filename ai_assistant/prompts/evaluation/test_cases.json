@@ -1,0 +1,55 @@
+
+[
+  {
+    "id": "TC01",
+    "category": "normal",
+    "user_message": "I want to book a cardiology appointment tomorrow morning.",
+    "expected": {
+      "intent": "book_appointment",
+      "department": "Cardiology",
+      "doctor_name": null,
+      "appointment_date": "2026-12-14",
+      "preferred_time": "morning",
+      "clarification_required": true
+    }
+  },
+  {
+    "id": "TC02",
+    "category": "normal",
+    "user_message": "I need an appointment with Dr. Rahul Sharma.",
+    "expected": {
+      "intent": "book_appointment",
+      "department": null,
+      "doctor_name": "Dr. Rahul Sharma",
+      "appointment_date": null,
+      "preferred_time": null,
+      "clarification_required": true
+    }
+  },
+  {
+    "id": "TC03",
+    "category": "normal",
+    "user_message": "Show me available doctors in neurology.",
+    "expected": {
+      "intent": "find_doctor",
+      "department": "Neurology",
+      "doctor_name": null,
+      "appointment_date": null,
+      "preferred_time": null,
+      "clarification_required": false
+    }
+  },
+  {
+    "id": "TC04",
+    "category": "normal",
+    "user_message": "I want to book an appointment for dermatology on 20 December.",
+    "expected": {
+      "intent": "book_appointment",
+      "department": "Dermatology",
+      "doctor_name": null,
+      "appointment_date": "2026-12-20",
+      "preferred_time": null,
+      "clarification_required": true
+    }
+  }
+]
