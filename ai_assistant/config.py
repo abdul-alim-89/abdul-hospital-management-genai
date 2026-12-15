@@ -11,7 +11,6 @@ class AISettings(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=BASE_DIR / ".env",
         env_file_encoding="utf-8",
-        env_prefix="AI_",
         extra="ignore",
     )
 
@@ -31,13 +30,18 @@ class AISettings(BaseSettings):
 
     output_price_per_million: float = Field(default=0.0, ge=0)
 
+    llm_provider: str
+    
+    aws_region: str = "ap-south-1"
+    
+    bedrock_model_id: str = ""
+
     @field_validator("model")
     @classmethod
     def validate_model(cls, value):
         if not value.strip():
             raise ValueError("Model name cannot be empty")
         return value
-
 
 @lru_cache
 def get_ai_settings() -> AISettings:
