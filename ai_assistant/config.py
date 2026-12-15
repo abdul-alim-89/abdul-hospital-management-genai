@@ -27,15 +27,9 @@ class AISettings(BaseSettings):
 
     max_output_tokens: int = Field(default=500, gt=0)
 
-    input_price_per_million: float = Field(
-        default=0.0,
-        ge=0,
-    )
+    input_price_per_million: float = Field(default=0.0, ge=0)
 
-    output_price_per_million: float = Field(
-        default=0.0,
-        ge=0,
-    )
+    output_price_per_million: float = Field(default=0.0, ge=0)
 
     @field_validator("model")
     @classmethod
