@@ -1,5 +1,5 @@
 
-from ai_assistant.llm.llm_client import LLMClient
+from ai_assistant.llm.llm_client_3 import LLMClient
 from ai_assistant.services.structured_output import (
     extract_appointment_request,
 )
