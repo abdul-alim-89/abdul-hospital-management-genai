@@ -1,40 +1,38 @@
-
+from db.database import SessionLocal
+from models.doctors import Doctor
+from models.departments import Department
 from sqlalchemy import select
-from sqlalchemy.orm import Session
-
-from models.doctors import Doctor, Department
+from sqlalchemy.orm import selectinload
 
 
-def search_doctors(
-    department_name: str,
-    db: Session,
-):
-    if not department_name:
+def run_search_doctors(department_name: str) -> list[dict]:
+    cleaned = department_name.strip() if department_name else ""
+    if not cleaned:
         raise ValueError("Department name is required.")
 
-    stmt = (
-        select(Doctor)
-        .join(
-            Department,
-            Doctor.department_id == Department.id
+    with SessionLocal() as db:
+        stmt = (
+            select(Doctor)
+            .join(Doctor.department)
+            .options(selectinload(Doctor.department))
+            .where(
+                Department.name.ilike(cleaned),
+                Doctor.is_active.is_(True),
+            )
         )
-        .where(
-            Department.name.ilike(department_name),
-            Doctor.is_active.is_(True),
-        )
-    )
+        doctors = db.scalars(stmt).fetchall()
 
-    doctors = db.scalars(stmt).all()
+        return [
+            {
+                "id": doc.id,
+                "first_name": doc.first_name,
+                "last_name": doc.last_name,
+                "specialization": doc.specialization,
+                "department": doc.department.name if doc.department else None,
+                "experience": doc.experience,
+                "fees": float(doc.fees) if doc.fees is not None else None,
+            }
+            for doc in doctors
+        ]
 
-    return [
-        {
-            "doctor_id": doctor.id,
-            "doctor_name": (
-                f"{doctor.first_name} {doctor.last_name}"
-            ),
-            "department": doctor.department.name,
-            "experience": doctor.experience,
-            "consultation_fee": doctor.fees,
-        }
-        for doctor in doctors
-    ]
+# print(run_search_doctors(department_name="cardiology"))

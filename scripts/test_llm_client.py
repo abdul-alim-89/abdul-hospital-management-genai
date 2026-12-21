@@ -1,5 +1,5 @@
 
-from ai_assistant.llm.llm_client import LLMClient
+from ai_assistant.llm.llm_client_3 import LLMClient
 
 client = LLMClient()
 
