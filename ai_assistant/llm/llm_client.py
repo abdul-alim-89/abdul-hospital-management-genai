@@ -5,6 +5,7 @@ from pydantic import BaseModel
 from ai_assistant.config import get_ai_settings
 from ai_assistant.llm.providers.factory import get_provider
 from ai_assistant.llm.types import LLMResponse
+from ai_assistant.reliability.retryf import retry_llm_call
 
 
 class LLMClient:
@@ -13,6 +14,7 @@ class LLMClient:
         settings = get_ai_settings()
         self.provider = get_provider(settings)
 
+    @retry_llm_call    
     def chat(
         self,
         messages: list[dict],
@@ -30,6 +32,7 @@ class LLMClient:
             tool_choice=tool_choice,
         )
 
+    @retry_llm_call
     def structured(
         self,
         messages: list[dict],
