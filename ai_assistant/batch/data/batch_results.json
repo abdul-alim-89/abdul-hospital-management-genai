@@ -1,0 +1,414 @@
+[
+    {
+        "id": "P001",
+        "status": "success",
+        "input_tokens": 850,
+        "output_tokens": 204,
+        "latency_seconds": 1.041,
+        "classification": {
+            "intent": "book_appointment",
+            "department": "cardiology",
+            "doctor_name": "",
+            "appointment_date": "",
+            "preferred_time": "",
+            "priority": "medium",
+            "sentiment": "neutral",
+            "summary": "Patient wants to book an appointment with a cardiologist.",
+            "confidence": 0.95,
+            "needs_human_review": false,
+            "review_reason": ""
+        }
+    },
+    {
+        "id": "P003",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P004",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P002",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P005",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P006",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P007",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P008",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P009",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P010",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P011",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P012",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P013",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P014",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P015",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P016",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P017",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P018",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P019",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P020",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P021",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P022",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P023",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P024",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P025",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P026",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P027",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P028",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P029",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P030",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P031",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P032",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P033",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P034",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P035",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P036",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P037",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P038",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P039",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P040",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P041",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P042",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P043",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P044",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P045",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P046",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P047",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P048",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P049",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    },
+    {
+        "id": "P050",
+        "status": "review",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": "LLM/API failure: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8tp71whemsazeterwsz18h7` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "latency_seconds": 0
+    }
+]

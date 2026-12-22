@@ -1,0 +1,23 @@
+{
+    "model": "openai/gpt-oss-20b",
+    "total_items": 50,
+    "processed_items": 50,
+    "successful_items": 1,
+    "failed_items": 49,
+    "human_review_items": 49,
+    "failure_rate_percent": 98.0,
+    "total_input_tokens": 850,
+    "total_output_tokens": 204,
+    "total_tokens": 1054,
+    "estimated_cost_usd": 0.000218,
+    "elapsed_seconds": 54.24,
+    "throughput_items_per_second": 0.922,
+    "average_seconds_per_item": 1.085,
+    "projection_100k": {
+        "items": 100000,
+        "estimated_time_hours": 30.14,
+        "estimated_tokens": 2108000,
+        "estimated_cost_usd": 0.44
+    },
+    "generated_at": "2026-12-22T10:31:37.017171+00:00"
+}
