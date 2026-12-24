@@ -1,7 +1,7 @@
 import pytest
 from pydantic import ValidationError
 
-from ai_assistant.schemas.chat import ChatRequest
+from schemas.chat import ChatRequest
 
 
 def test_valid_message():
