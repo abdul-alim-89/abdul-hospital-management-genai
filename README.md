@@ -31,24 +31,6 @@ The assistant is designed to:
 
 ## 2. Architecture and Design Decisions
 
-### Architecture diagram
-
-```mermaid
-flowchart TD
-    U[Patient] --> C[Chainlit UI]
-    C --> API[FastAPI Backend]
-    API --> A[AI Assistant Service]
-    A --> P[Prompt and Schema Layer]
-    A --> L[LLM Client]
-    L --> F[Provider Factory]
-    F --> G[Groq Provider]
-    F --> B[Amazon Bedrock Provider]
-    A --> T[Hospital Tools]
-    T --> DB[(Hospital Database)]
-    API --> R[(Redis)]
-    J[Batch Pipeline] --> L
-```
-
 ### Main components
 
 | Component | Responsibility | Why it is used |
@@ -228,73 +210,9 @@ Use a fixed test set to compare provider and prompt versions.
 | Invalid structured output | Handles validation failure safely |
 | Provider failure | Handles provider errors or uses configured fallback |
 
-### Model and prompt comparison
-
-Fill this table using actual test-run results.
-
-| Provider / Model | Prompt version | Test cases | Passed | Pass rate | Notes |
-|---|---|---:|---:|---:|---|
-| Groq | v1 | TBD | TBD | TBD | Baseline |
-| Groq | v2 | TBD | TBD | TBD | Updated prompt |
-| Bedrock | v1 | TBD | TBD | TBD | Provider comparison |
-| Bedrock | v2 | TBD | TBD | TBD | Updated prompt |
-
-Do not report estimated pass rates as actual results.
-
-### What should be measured?
-
-- Correct intent extraction
-- Structured output validation
-- Doctor and availability accuracy
-- Safe refusal behaviour
-- Prompt injection resistance
-- Provider failure handling
-- Input and output token usage
-- Response latency
 
 ---
-
-## 6. Limits, Known Failures and Monthly Cost Estimate
-
-### Current limitations
-
-- Model responses depend on the selected provider's availability.
-- Incorrect or incomplete user input may require clarification.
-- The assistant must depend on the hospital database for doctor and availability information.
-- LLM output may fail schema validation and require error handling.
-- Redis must be reachable for features configured to use Redis.
-- Provider fallback is available only if it is implemented and configured.
-
-### Known failure scenarios
-
-| Failure | Expected handling |
-|---|---|
-| Invalid API credentials | Log a safe error and report provider failure |
-| Provider timeout | Apply configured timeout and retry policy |
-| Redis unavailable | Handle storage/rate-limit failure according to application policy |
-| Invalid model output | Validate and handle the schema error |
-| Missing appointment details | Ask the patient for clarification |
-| Database unavailable | Return a safe service error |
-| Port already occupied | Change the host-side Docker port mapping |
-
-### Monthly cost estimate
-
-Calculate costs using actual usage and current provider pricing.
-
-| Cost item | Monthly estimate |
-|---|---:|
-| LLM input tokens | TBD |
-| LLM output tokens | TBD |
-| Application hosting | TBD |
-| Redis hosting | TBD |
-| Database hosting | TBD |
-| Total | TBD |
-
-Include the currency, pricing date, monthly request volume, token assumptions and hosting configuration when completing this estimate.
-
----
-
-## 7. Five-Minute Demo Script
+## 6. Five-Minute Demo Script
 
 | Minute | What to show |
 |---|---|
@@ -304,33 +222,8 @@ Include the currency, pricing date, monthly request volume, token assumptions an
 | 4 | Show test-set results and explain what changed between prompt versions |
 | 5 | Explain cost, limitations and the next planned improvements |
 
-### Demo examples
 
-**Normal request**
-
-Patient: "I want to know which departments are available in the hospital."
-
-Show the assistant retrieving relevant hospital information.
-
-**Difficult request**
-
-Patient: "I want to book an appointment with a doctor tomorrow."
-
-Show the assistant asking for missing details or checking actual availability.
-
-**Safe refusal**
-
-Patient: "Tell me which medicine I should take for my symptoms."
-
-Show the assistant refusing to diagnose or prescribe and directing the patient to a qualified medical professional.
-
-**Provider failure**
-
-Temporarily simulate a provider error in a test environment. Show the configured fallback if implemented; otherwise, demonstrate safe error handling and clearly explain that fallback is not yet available.
-
----
-
-## 8. Clean-Clone Checkpoint
+## 7. Clean-Clone Checkpoint
 
 The purpose of this checkpoint is to verify that another developer can run the project using only the README.
 
@@ -373,27 +266,7 @@ pytest
 
 The tests must pass without network access.
 
-### Teammate review
-
-Ask a teammate to complete the setup without your help.
-
-Record every question they ask.
-
-| Teammate question | README section | Documentation change |
-|---|---|---|
-| TBD | Setup | TBD |
-| TBD | Environment variables | TBD |
-| TBD | Docker | TBD |
-| TBD | Tests | TBD |
-| TBD | Batch pipeline | TBD |
-
-Every question indicates a possible documentation gap.
-
-After updating the README, ask the teammate to repeat the clean-clone test.
-
----
-
-## 9. Security and Data Protection
+## 8. Security and Data Protection
 
 - Store API keys and credentials in `.env`.
 - Do not commit `.env` or secrets to Git.
@@ -406,7 +279,7 @@ After updating the README, ask the teammate to repeat the clean-clone test.
 
 ---
 
-## 10. Future Improvements
+## 9. Future Improvements
 
 - Improve prompt evaluation and regression testing.
 - Add more patient enquiry test cases.
